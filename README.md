@@ -136,7 +136,7 @@
 > 
 > **기술** : Spring Boot, *JavaScript*, *DJango*, *MySQL*
 > 
-> **역할** : DB설계 및 구축, 서버 사이드 구현, JavaScript의 Ajax
+> **역할** : DB설계 및 구축, 서버 사이드 구현, Ajax를 이용한 비동기 통신
 > 
 > **소개** : https://github.com/Link-State/pit-a-pat
 <br>
